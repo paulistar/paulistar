@@ -39,4 +39,4 @@
 
 ---
 
-*Versao em Portugues: Engenheiro Full Stack com +13 anos de experiencia em sistemas web, PostgreSQL/Supabase (RLS), infraestrutura Linux VPS/Docker/cPanel, AppSec e Tracking Server-Side. Cidadania brasileira e europeia (italiana), disponivel para atuacao 100% remota.*
+*Versão em Português: Engenheiro Full Stack com +13 anos de experiência em sistemas web, PostgreSQL/Supabase (RLS), infraestrutura Linux VPS/Docker/cPanel, AppSec e Tracking Server-Side. Cidadania brasileira e europeia (italiana), disponível para atuação 100% remota.*
